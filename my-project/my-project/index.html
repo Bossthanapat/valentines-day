@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Magic Menu | Main Hub</title>
+  <link rel="stylesheet" href="./style.css">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+</head>
+<body>
+
+<div class="menu">
+  <div class="toggle">
+    <i class="fa-solid fa-heart" style="color: #ff4d4d;"></i>
+  </div>
+
+  <li style="--i: 0; --clr: #ffadad">
+  <a href="page-i/index.html">I</a>  </li>
+  <li style="--i: 1; --clr: #ffd6a5"><a href="./page-l/index.html">L</a></li>
+  <li style="--i: 2; --clr: #fdffb6"><a href="./page-o1/index.html">O</a></li>
+  <li style="--i: 3; --clr: #caffbf"><a href="./page-v/index.html">V</a></li>
+  <li style="--i: 4; --clr: #9bfbc0"><a href="./page-e/index.html">E</a></li>
+  <li style="--i: 5; --clr: #a0c4ff"><a href="./page-y/index.html">Y</a></li>
+  <li style="--i: 6; --clr: #bdb2ff"><a href="./page-o2/index.html">O</a></li>
+  <li style="--i: 7; --clr: #ffc6ff"><a href="./page-u/index.html">U</a></li>
+</div>
+
+<script src="./script.js"></script>
+</body>
+</html>
+
+<audio id="bgMusic" loop>
+  <source src="https://www.bensound.com/bensound-music/bensound-love.mp3" type="audio/mpeg">
+</audio>
+
+<script>
+  // เล่นเพลงเมื่อมีการคลิกครั้งแรก (ตามนโยบายบราวเซอร์)
+  document.addEventListener('click', function() {
+    const audio = document.getElementById('bgMusic');
+    audio.volume = 0.3; // ปรับความดัง 30%
+    audio.play();
+  }, { once: true });
+</script>

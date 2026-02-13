@@ -1,0 +1,163 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <title>Husky Dog Animation CSS | @coding.stella</title>
+  <link rel="stylesheet" href="https://public.codepenassets.com/css/normalize-5.0.0.min.css">
+  <link rel="stylesheet" href="./style.css">
+
+</head>
+
+<body>
+  <div class="husky">
+    <div class="mane">
+      <div class="coat"></div>
+    </div>
+    <div class="body">
+      <div class="head">
+        <div class="ear"></div>
+        <div class="ear"></div>
+        <div class="face">
+          <div class="eye"></div>
+          <div class="eye"></div>
+          <div class="nose"></div>
+          <div class="mouth">
+            <div class="lips"></div>
+            <div class="tongue"></div>
+          </div>
+        </div>
+      </div>
+      <div class="torso"></div>
+    </div>
+    <div class="legs">
+      <div class="front-legs">
+        <div class="leg"></div>
+        <div class="leg"></div>
+      </div>
+      <div class="hind-leg">
+      </div>
+    </div>
+    <div class="tail">
+      <div class="tail">
+        <div class="tail">
+          <div class="tail">
+            <div class="tail">
+              <div class="tail">
+                <div class="tail"></div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <svg xmlns="http://www.w3.org/2000/svg" version="1.1" style="position:absolute">
+    <defs>
+
+
+      <filter id="squiggly-0">
+        <feTurbulence id="turbulence" baseFrequency="0.02" numOctaves="3" result="noise" seed="0" />
+        <feDisplacementMap id="displacement" in="SourceGraphic" in2="noise" scale="2" />
+      </filter>
+      <filter id="squiggly-1">
+        <feTurbulence id="turbulence" baseFrequency="0.02" numOctaves="3" result="noise" seed="1" />
+        <feDisplacementMap in="SourceGraphic" in2="noise" scale="3" />
+      </filter>
+
+      <filter id="squiggly-2">
+        <feTurbulence id="turbulence" baseFrequency="0.02" numOctaves="3" result="noise" seed="2" />
+        <feDisplacementMap in="SourceGraphic" in2="noise" scale="2" />
+      </filter>
+      <filter id="squiggly-3">
+        <feTurbulence id="turbulence" baseFrequency="0.02" numOctaves="3" result="noise" seed="3" />
+        <feDisplacementMap in="SourceGraphic" in2="noise" scale="3" />
+      </filter>
+
+      <filter id="squiggly-4">
+        <feTurbulence id="turbulence" baseFrequency="0.02" numOctaves="3" result="noise" seed="4" />
+        <feDisplacementMap in="SourceGraphic" in2="noise" scale="1" />
+      </filter>
+    </defs>
+  </svg>
+
+  <a href="../index.html" class="back-to-menu">
+   <i class="fas fa-arrow-left"></i> กลับหน้าเมนู
+</a>
+
+<style>
+  .back-to-menu {
+    position: fixed;
+    bottom: 20px;
+    left: 20px;
+    z-index: 9999;
+    background: rgba(255, 255, 255, 0.2);
+    backdrop-filter: blur(5px);
+    color: white;
+    padding: 10px 20px;
+    border-radius: 30px;
+    text-decoration: none;
+    font-family: 'Poppins', sans-serif;
+    font-size: 14px;
+    border: 1px solid rgba(255, 255, 255, 0.3);
+    transition: 0.3s;
+    display: flex;
+    align-items: center;
+    gap: 8px;
+  }
+  .back-to-menu:hover {
+    background: white;
+    color: #252432;
+    transform: translateX(5px);
+  }
+</style>
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+
+<div class="speech-bubble">Happy Valentine! Woof!</div>
+
+<style>
+.speech-bubble {
+  position: absolute;
+  top: 15%;
+  background: white;
+  padding: 15px;
+  border-radius: 20px;
+  font-family: 'Poppins', sans-serif;
+  font-size: 1.2rem;
+  box-shadow: 5px 5px 0px rgba(0,0,0,0.1);
+  animation: bounce 2s infinite;
+}
+
+.speech-bubble:after { /* ทำส่วนแหลมของกล่องคำพูด */
+  content: '';
+  position: absolute;
+  bottom: -10px;
+  left: 50%;
+  border-width: 10px 10px 0;
+  border-style: solid;
+  border-color: white transparent;
+}
+
+@keyframes bounce {
+  0%, 100% { transform: translateY(0); }
+  50% { transform: translateY(-10px); }
+}
+</style>
+
+</body>
+
+</html>
+<script>
+const husky = document.querySelector('.husky');
+// เปลี่ยนลิงก์เสียงเป็นตัวที่โหลดง่ายขึ้น
+const barkSound = new Audio('https://assets.mixkit.co/active_storage/sfx/1013/1013-preview.mp3'); 
+
+husky.addEventListener('click', () => {
+    // รีเซ็ตเวลาเสียงให้เริ่มใหม่ทุกครั้งที่คลิก (กันรัวๆ)
+    barkSound.currentTime = 0; 
+    barkSound.play().catch(error => {
+        console.log("Browser บล็อกการเล่นเสียงอัตโนมัติ: ", error);
+    });
+});
+</script>

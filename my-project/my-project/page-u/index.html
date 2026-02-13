@@ -1,0 +1,90 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Valentine's Day card</title>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Annie+Use+Your+Telescope&family=Petemoss&family=Roboto:ital,wght@0,100..900;1,100..900&family=Shantell+Sans:ital,wght@0,300..800;1,300..800&display=swap"
+        rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="envelope">
+        <div class="envelope-lid"></div>
+        <div class="envelope-lid envelope-lid-secondary"></div>
+        <div class="card-wrapper">
+            <div class="card">
+                <div class="card-cover">
+                    <div class="card-side card-side-primary">
+                        <h1 class="card-title">
+                            <span class="card-title-secondary">Happy</span>
+                            <span class="card-title-main">Valentine <span
+                                    class="card-title-apostrophe">❤️</span>s</span>
+                            <span class="card-title-secondary">Day</span>
+                        </h1>
+                    </div>
+                    <div class="card-side card-side-secondary"></div>
+                </div>
+                <div class="card-body">
+                    <p>To my Dear,</p>
+                    <p>From the first moment I saw you, I knew I couldn't live without you. 
+                        Even though we're far apart, I want you to know how much I love you, and I wish our love lasts forever. —
+                    </p>
+                    <p>Happy Valentine's Day!</p>
+
+                </div>
+            </div>
+        </div>
+        <div class="heart-seal"></div> </div>
+
+       <script  src="./script.js"></script>
+<a href="../index.html" class="back-to-menu">
+   <i class="fas fa-arrow-left"></i> กลับหน้าเมนู
+</a>
+
+<style>
+  .back-to-menu {
+    position: fixed;
+    bottom: 20px;
+    left: 20px;
+    z-index: 9999;
+    background: rgba(255, 255, 255, 0.2);
+    backdrop-filter: blur(5px);
+    color: white;
+    padding: 10px 20px;
+    border-radius: 30px;
+    text-decoration: none;
+    font-family: 'Poppins', sans-serif;
+    font-size: 14px;
+    border: 1px solid rgba(255, 255, 255, 0.3);
+    transition: 0.3s;
+    display: flex;
+    align-items: center;
+    gap: 8px;
+  }
+  .back-to-menu:hover {
+    background: white;
+    color: #252432;
+    transform: translateX(5px);
+  }
+</style>
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+
+<script src="https://cdn.jsdelivr.net/npm/canvas-confetti@1.5.1/dist/confetti.browser.min.js"></script>
+<script>
+  // เมื่อเอาเมาส์จี้ซองจดหมาย ให้หัวใจพุ่งออกมา
+  const envelope = document.querySelector('.envelope');
+  envelope.addEventListener('mouseenter', () => {
+    confetti({
+      particleCount: 100,
+      spread: 70,
+      origin: { y: 0.6 },
+      colors: ['#ff4d4d', '#ffc6ff', '#ffffff'],
+      shapes: ['circle']
+    });
+  });
+</script>
+</body>
+
+</html>

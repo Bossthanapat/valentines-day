@@ -1,0 +1,197 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+	<meta charset="UTF-8">
+	<title>Memory Unmasked Game | @coding.stella</title>
+	<meta name="viewport" content="width=device-width, initial-scale=1">
+	<link rel="stylesheet" href="https://public.codepenassets.com/css/reset-2.0.min.css">
+	<link rel="stylesheet" href="./style.css">
+</head>
+
+<body>
+	<main>
+		<div class="game">
+			<div class="board is-loading">
+				<button id="alien" class="card">
+					<div class="content">
+						<span class="face">🙂</span>
+						<div class="prop">
+							<div class="alien-mask">
+								<span class="mask">👽</span>
+								<span class="hand">🫰</span>
+							</div>
+						</div>
+					</div>
+				</button>
+				<button id="ogre" class="card">
+					<div class="content">
+						<span class="face">🙂</span>
+						<div class="prop">
+							<div class="ogre-mask">
+								<span class="hand">🫸</span>
+								<span class="mask">👹</span>
+								<span class="hand">🫷</span>
+							</div>
+						</div>
+					</div>
+				</button>
+				<button id="robot" class="card">
+					<div class="content">
+						<span class="face">🙂</span>
+						<div class="prop">
+							<div class="robot-mask">
+								<span class="mask">🤖</span>
+								<span class="hand">🫳</span>
+							</div>
+						</div>
+					</div>
+				</button>
+				<button id="clown" class="card">
+					<div class="content">
+						<span class="face">🙂</span>
+						<div class="prop">
+							<div class="clown-mask">
+								<span class="hand">🫸</span>
+								<span class="mask">🤡</span>
+								<span class="hand">🫷</span>
+							</div>
+						</div>
+					</div>
+				</button>
+				<button id="pumpkin" class="card">
+					<div class="content">
+						<span class="face">🙂</span>
+						<div class="prop">
+							<div class="pumpkin-mask">
+								<span class="mask">🎃</span>
+								<span class="hand">🫳</span>
+							</div>
+						</div>
+					</div>
+				</button>
+				<button id="frog" class="card">
+					<div class="content">
+						<span class="face">🙂</span>
+						<div class="prop">
+							<div class="frog-mask">
+								<span class="mask">🐸</span>
+								<span class="hand">🫰</span>
+							</div>
+						</div>
+					</div>
+				</button>
+				<button id="skull" class="card">
+					<div class="content">
+						<span class="face">🙂</span>
+						<div class="prop">
+							<div class="skull-mask">
+								<span class="mask">💀</span>
+								<span class="hand">👌</span>
+							</div>
+						</div>
+					</div>
+				</button>
+				<button id="cow" class="card">
+					<div class="content">
+						<span class="face">🙂</span>
+						<div class="prop">
+							<div class="cow-mask">
+								<span class="mask">🐮</span>
+								<span class="hand">🫳</span>
+							</div>
+						</div>
+					</div>
+				</button>
+				<button id="disguise" class="card">
+					<div class="content">
+						<span class="face">🙂</span>
+						<div class="prop">
+							<div class="disguise-mask">
+								<span class="hand">🫸</span>
+								<span class="mask">🥸</span>
+								<span class="hand">🫷</span>
+							</div>
+						</div>
+					</div>
+				</button>
+				<button id="eye" class="card">
+					<div class="content">
+						<span class="face">🙂</span>
+						<div class="prop">
+							<div class="eye-mask">
+								<span class="mask">👁️</span>
+								<span class="hand">👌</span>
+							</div>
+						</div>
+					</div>
+				</button>
+				<button id="dragon" class="card">
+					<div class="content">
+						<span class="face">🙂</span>
+						<div class="prop">
+							<div class="dragon-mask">
+								<span class="mask">🐲</span>
+								<span class="hand">🫰</span>
+							</div>
+						</div>
+					</div>
+				</button>
+				<button id="fox" class="card">
+					<div class="content">
+						<span class="face">🙂</span>
+						<div class="prop">
+							<div class="fox-mask">
+								<span class="mask">🦊</span>
+								<span class="hand">🫰</span>
+							</div>
+						</div>
+					</div>
+				</button>
+			</div>
+			<div class="marquee">
+				<span class="marquee-text">Unmasked!</span>
+			</div>
+		</div>
+		<div class="interface">
+			<div class="interface-data interface-data-tries">Tries: <span class="tries-value">0</span></div>
+			<div class="interface-data interface-data-best">Best: <span class="best-value">0</span></div>
+			<button id="reset-game" class="interface-btn">Reset game</button>
+		</div>
+	</main>
+	<script src="./script.js"></script>
+
+  <a href="../index.html" class="back-to-menu">
+   <i class="fas fa-arrow-left"></i> กลับหน้าเมนู
+</a>
+
+<style>
+  .back-to-menu {
+    position: fixed;
+    bottom: 20px;
+    left: 20px;
+    z-index: 9999;
+    background: rgba(255, 255, 255, 0.2);
+    backdrop-filter: blur(5px);
+    color: white;
+    padding: 10px 20px;
+    border-radius: 30px;
+    text-decoration: none;
+    font-family: 'Poppins', sans-serif;
+    font-size: 14px;
+    border: 1px solid rgba(255, 255, 255, 0.3);
+    transition: 0.3s;
+    display: flex;
+    align-items: center;
+    gap: 8px;
+  }
+  .back-to-menu:hover {
+    background: white;
+    color: #252432;
+    transform: translateX(5px);
+  }
+</style>
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+</body>
+
+</html>
